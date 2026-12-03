@@ -137,6 +137,9 @@ input,select{font:inherit;padding:12px;border:1px solid var(--line);border-radiu
 
 /* ---------- RODAPÉ ---------- */
 footer{padding:28px 0 40px;color:var(--muted);font-size:15px}
+   .hero-grid{display:flex;flex-wrap:wrap;align-items:center;gap:24px}
+.hero-texto{flex:1 1 220px}
+.foto{width:240px;height:240px;object-fit:cover;object-position:center top;border-radius:10px;border:1px solid var(--line)}
 </style>
 </head>
 
@@ -149,8 +152,13 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:15px}
 <!-- ======== TOPO / APRESENTAÇÃO ======== -->
 <header class="hero"><div class="wrap">
   <h1>Barbearia IceGurt</h1>              <!-- h1: título principal (só deve haver um por página) -->
-  <p>Corte, barba e toalha quente. Agende pelo WhatsApp em 30 segundos.</p>
-  <a class="btn" href="#agendar">Agendar horário</a>
+<div class="hero-grid">
+  <div class="hero-texto">
+    <p>Corte, barba e toalha quente. Agende pelo WhatsApp em 30 segundos.</p>
+    <a class="btn" href="#agendar">Agendar horário</a>
+  </div>
+  <img class="foto" src="foto.jpg" alt="Foto da barbearia">
+</div>
   <!-- href="#agendar" leva até o elemento com id="agendar" (a seção do formulário, mais abaixo) -->
 </div></header>
 
@@ -204,7 +212,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:15px}
 </div></section>
 
 <!-- ======== RODAPÉ ======== -->
-<footer><div class="wrap">Rua Marcelinho, 6767, número do WhatsApp: 4002-8922</div></footer>
+<footer><div class="wrap">Rua Fulanita, 6767, número do WhatsApp: 4002-8922</div></footer>
 <div class="pole"></div>  <!-- Faixa listrada do fim da página -->
 
 <script>
